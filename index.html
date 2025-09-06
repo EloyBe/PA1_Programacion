@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parroquia San Juan Bautista - Challabamba</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- AOS Animations -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio"><i class="bi bi-church"></i> San Juan Bautista</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#historia">Historia</a></li>
+          <li class="nav-item"><a class="nav-link" href="#actividades">Actividades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#horarios">Horarios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#eventos">Eventos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero con carrusel -->
+  <header id="inicio" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active vh-100 d-flex align-items-center justify-content-center bg-dark text-white text-center">
+        <div data-aos="fade-up">
+          <h1 class="display-4">Bienvenidos a la Parroquia</h1>
+          <p class="lead">San Juan Bautista - Challabamba</p>
+        </div>
+      </div>
+      <div class="carousel-item vh-100">
+        <img src="imag/virgen.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Parroquia">
+      </div>
+      <div class="carousel-item vh-100">
+        <img src="imag/invitacion.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Comunidad">
+      </div>
+      <div class="carousel-item vh-100">
+        <img src="imag/danzas.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Comunidad">
+      </div>
+    </div>
+  </header>
+
+  <!-- Historia -->
+  <section id="historia" class="container py-5" data-aos="fade-right">
+    <h2 class="text-center mb-4">Nuestra Historia</h2>
+    <p class="lead text-center">La Parroquia San Juan Bautista de Challabamba es un espacio de fe y encuentro comunitario que acompaña a las familias en su camino espiritual, promoviendo la comunión, participación y misión evangelizadora.</p>
+  </section>
+
+  <!-- Actividades -->
+  <section id="actividades" class="bg-light py-5">
+    <div class="container" data-aos="fade-up">
+      <h2 class="text-center mb-4">Actividades Pastorales</h2>
+      <div class="row text-center">
+        <div class="col-md-4 mb-3"><i class="bi bi-book fs-1 text-primary"></i><h5>Catequesis</h5><p>Formación en la fe para niños, jóvenes y adultos.</p></div>
+        <div class="col-md-4 mb-3"><i class="bi bi-people fs-1 text-success"></i><h5>Pastoral Juvenil</h5><p>Espacios de encuentro, reflexión y servicio de jóvenes.</p></div>
+        <div class="col-md-4 mb-3"><i class="bi bi-heart fs-1 text-danger"></i><h5>Pastoral Familiar</h5><p>Acompañamiento a matrimonios y familias.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Horarios -->
+  <section id="horarios" class="container py-5" data-aos="zoom-in">
+    <h2 class="text-center mb-4">Horarios de Misa</h2>
+    <table class="table table-bordered text-center">
+      <thead class="table-dark">
+        <tr><th>Día</th><th>Horario</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Lunes - Viernes</td><td>7:00 pm</td></tr>
+        <tr><td>Sábado</td><td>6:00 pm</td></tr>
+        <tr><td>Domingo</td><td>8:00 am y 10:00 am</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Eventos -->
+  <section id="eventos" class="bg-light py-5">
+    <div class="container" data-aos="fade-up">
+      <h2 class="text-center mb-4">Noticias y Eventos</h2>
+      <div class="row">
+        <div class="col-md-4"><div class="card"><img src="imag/Misa.jpg" class="card-img-top"><div class="card-body"><h5>Misa Patronal</h5><p>Celebración en honor a San Juan Bautista.</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="imag/retiro.jpg" class="card-img-top"><div class="card-body"><h5>Retiro Espiritual</h5><p>Jornada de reflexión para jóvenes y adultos.</p></div></div></div>
+        <div class="col-md-4"><div class="card"><img src="imag/caritas.png" class="card-img-top"><div class="card-body"><h5>Cáritas</h5><p>Campaña solidaria de ayuda social.</p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="container py-5" data-aos="fade-up">
+    <h2 class="text-center mb-4">Contáctanos</h2>
+    <form id="formContacto" class="p-4 shadow rounded bg-white">
+      <div class="mb-3">
+        <label for="nombre" class="form-label">Nombre</label>
+        <input type="text" class="form-control" id="nombre" required>
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label">Correo electrónico</label>
+        <input type="email" class="form-control" id="email" required>
+      </div>
+      <div class="mb-3">
+        <label for="mensaje" class="form-label">Mensaje</label>
+        <textarea class="form-control" id="mensaje" rows="3" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-success w-100">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4">
+    <p>&copy; 2025 Parroquia San Juan Bautista - Challabamba</p>
+    <p><i class="bi bi-geo-alt"></i> Calle Pizarro s/n - Challabamba | <i class="bi bi-telephone"></i> +51 950808862</p>
+    <div>
+      <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="text-white"><i class="bi bi-whatsapp"></i></a>
+    </div>
+  </footer>
+
+  <!-- Botón ir arriba -->
+  <button id="btnTop" class="btn btn-primary"><i class="bi bi-arrow-up"></i></button>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>AOS.init();</script>
+</body>
+</html>
